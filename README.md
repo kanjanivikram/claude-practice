@@ -1,3 +1,3 @@
-# claude-practice
+# Vikram Kanjani
 
-Personal profile website for Vikram Kanjani, built from my resume.
+Personal profile website: https://kanjanivikram.github.io/
