@@ -18,6 +18,10 @@ header.hero{max-width:960px;margin:auto;padding:5rem 1.25rem 3rem}
 .hero h1{font-size:clamp(2.2rem,6vw,3.6rem);margin:.2rem 0;line-height:1.1}
 .hero p.role{color:var(--accent);font-size:1.3rem;margin:0 0 1rem}
 .hero p.lead{max-width:680px;color:var(--muted)}
+.intro{display:flex;gap:2.5rem;align-items:center;flex-wrap:wrap}
+.photo{width:220px;height:220px;border-radius:50%;overflow:hidden;flex:none;border:4px solid var(--accent);background:var(--card)}
+.photo img{display:block;width:150%;max-width:none;margin-left:-25%}
+.intro>div:last-child{flex:1;min-width:260px}
 .btn{display:inline-block;margin:.5rem .5rem 0 0;padding:.6rem 1.1rem;border-radius:8px;border:1px solid var(--accent);font-weight:600}
 .btn.primary{background:var(--accent);color:var(--bg)}.btn:hover{text-decoration:none;opacity:.88}
 section{max-width:960px;margin:auto;padding:2.5rem 1.25rem}
@@ -43,12 +47,17 @@ footer{text-align:center;color:var(--muted);padding:2.5rem 1rem;border-top:1px s
 </div></nav>
 
 <header class="hero">
+  <div class="intro">
+  <div class="photo"><img src="photo.jpg" alt="Portrait of Vikram Kanjani"></div>
+  <div>
   <p style="margin:0;color:var(--muted)">Hello, I'm</p>
   <h1>Vikram Kanjani</h1>
   <p class="role">Cloud Engineer · Cloud Security</p>
   <p class="lead">I design, automate and secure cloud infrastructure across GCP, AWS and Azure, with a focus on Kubernetes, Infrastructure as Code and compliance.</p>
   <a class="btn primary" href="#experience">View experience</a>
   <a class="btn" href="https://github.com/kanjanivikram">GitHub</a>
+  </div>
+  </div>
   <div class="stats">
     <div><b>4+</b>years in cloud</div>
     <div><b>3</b>major clouds</div>
